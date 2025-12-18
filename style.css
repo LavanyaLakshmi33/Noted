@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg,#f6f4ff,#fff);
+  color: #2b2b33;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 24px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+h1 { font-size: 40px; margin: 0; }
+header p { font-size: 14px; color: #777; }
+
+.bubble {
+  background: #fff;
+  border-radius: 26px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 30px rgba(108,99,255,.12);
+}
+
+.label {
+  font-size: 13px;
+  color: #6f6f85;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.options, .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.options button, .chips button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #f0effa;
+  cursor: pointer;
+}
+
+button.active {
+  background: #6c63ff;
+  color: #fff;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 16px;
+  border: none;
+  background: #f0effa;
+}
+
+textarea { height: 80px; resize: none; }
+
+.save {
+  width: 100%;
+  padding: 16px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg,#6c63ff,#9d98ff);
+  color: #fff;
+  font-size: 16px;
+}
+
+.stats-link {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: #6c63ff;
+  text-decoration: none;
+}
+
+.hidden { display: none; }
+
+/* WRAPPED */
+.wrapped {
+  height: 100vh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+}
+
+.wrap-card {
+  min-height: 100vh;
+  padding: 60px 28px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro {
+  background: linear-gradient(135deg,#6c63ff,#9d98ff);
+  color: #fff;
+}

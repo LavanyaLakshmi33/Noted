@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noted</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Noted</h1>
+    <p>Patterns, not pressure.</p>
+  </header>
+
+  <!-- DATE -->
+  <section class="bubble">
+    <span class="label">Day</span>
+    <input type="date" id="date">
+  </section>
+
+  <!-- MOOD -->
+  <section class="bubble">
+    <span class="label">Mood</span>
+    <div class="options" id="mood">
+      <button>Happy</button>
+      <button>Calm</button>
+      <button>Neutral</button>
+      <button>Sad</button>
+      <button>Anxious</button>
+      <button>Angry</button>
+      <button>Numb</button>
+    </div>
+  </section>
+
+  <!-- CRY -->
+  <section class="bubble">
+    <span class="label">Did I cry today?</span>
+    <div class="options" id="cry">
+      <button>No</button>
+      <button>Yes</button>
+    </div>
+    <input type="text" id="cryReason" class="hidden"
+      maxlength="100" placeholder="Why? (optional)">
+  </section>
+
+  <!-- SOCIAL -->
+  <section class="bubble">
+    <span class="label">Social energy</span>
+    <div class="options" id="social">
+      <button>Low</button>
+      <button>Medium</button>
+      <button>High</button>
+    </div>
+  </section>
+
+  <!-- HEALTH -->
+  <section class="bubble">
+    <span class="label">Health</span>
+    <div class="options" id="health">
+      <button>Okay</button>
+      <button>Not okay</button>
+    </div>
+
+    <div id="symptoms" class="hidden">
+      <span class="label">Symptoms</span>
+      <div class="chips">
+        <button>Cold</button>
+        <button>Fever</button>
+        <button>Cough</button>
+        <button>Headache</button>
+        <button>Stomach pain</button>
+        <button>Diarrhea</button>
+        <button>Periods</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEATHER -->
+  <section class="bubble">
+    <span class="label">Weather</span>
+    <div class="options" id="weather">
+      <button>Sunny</button>
+      <button>Cloudy</button>
+      <button>Rainy</button>
+      <button>Hot</button>
+      <button>Cold</button>
+    </div>
+  </section>
+
+  <!-- REFLECTION -->
+  <section class="bubble">
+    <span class="label">Anything about today?</span>
+    <textarea id="reflection" maxlength="200"
+      placeholder="Optional"></textarea>
+  </section>
+
+  <button class="save" onclick="saveDay()">Note today</button>
+
+  <a href="stats.html" class="stats-link">See patterns →</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

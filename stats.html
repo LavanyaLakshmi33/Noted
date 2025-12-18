@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noted · Patterns</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Patterns</h1>
+    <p>Looking back, gently.</p>
+  </header>
+
+  <section class="bubble">
+    <span class="label">View</span>
+    <div class="options" id="range">
+      <button class="active" onclick="setRange('week',event)">Week</button>
+      <button onclick="setRange('month',event)">Month</button>
+      <button onclick="setRange('year',event)">Year</button>
+    </div>
+  </section>
+
+  <section class="bubble">
+    <span class="label">Summary</span>
+    <div id="summaryText"></div>
+  </section>
+
+  <section class="bubble">
+    <span class="label">Mood</span>
+    <canvas id="moodChart"></canvas>
+  </section>
+
+  <section class="bubble">
+    <span class="label">Crying</span>
+    <canvas id="cryChart"></canvas>
+  </section>
+
+  <section class="bubble">
+    <span class="label">Why you cried</span>
+    <canvas id="cryReasonChart"></canvas>
+  </section>
+
+  <section class="bubble">
+    <span class="label">Social energy</span>
+    <canvas id="socialChart"></canvas>
+  </section>
+
+  <a href="wrapped.html" class="stats-link">See year wrapped →</a>
+  <a href="index.html" class="stats-link">← Back</a>
+</div>
+
+<script src="script.js"></script>
+<script>renderStats();</script>
+</body>
+</html>
